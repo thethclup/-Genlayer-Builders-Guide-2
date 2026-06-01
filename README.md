@@ -271,7 +271,7 @@ you will be asked for your github username and password
 
 <img width="1708" height="720" alt="h,mm" src="https://github.com/user-attachments/assets/963c4709-2f68-465c-8be7-50ceb6c9e75a" />
 
-# GUIDE MADE BY CHUKSDAKINGS, [X](https://x.com/chuksdakingz)
+
 
 
 
